@@ -1,0 +1,5 @@
+# Verdora
+
+## Dev
+- bun
+- nodejs
